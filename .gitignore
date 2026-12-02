@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 构建产物
+build/
+dist/
+*.spec
+tests/_out/
+
+# 抠图模型（约 170MB，首次运行自动下载，不入库）
+models/
+
+# 本地测试素材（第三方图片，仅供本地自测）
+测试素材/
+测试完整素材/
+
+# 发布包（作为 Release 附件上传，不入库）
+*.zip
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 日志 / 临时
+*.log
+*.tmp

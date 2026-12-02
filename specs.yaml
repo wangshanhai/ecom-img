@@ -1,0 +1,52 @@
+# ============================================================
+# 平台规格表
+# ------------------------------------------------------------
+# 改这个文件不需要改代码，也不需要重新打包发布。
+# 各平台规则会变，请以官方最新商品发布规则为准。
+#
+# mode 说明：
+#   cover   = 等比放大后居中裁剪，铺满画布（不变形，可能裁掉边缘）
+#   contain = 等比缩放到完整放进画布，四周留背景色（不裁剪，可能留白）
+#   stretch = 强制拉伸到目标尺寸（会变形，一般不推荐）
+# ============================================================
+
+platforms:
+  taobao:
+    name: 淘宝/天猫
+    size: [800, 800]
+    mode: cover
+    bg: "#FFFFFF"
+    format: jpg
+    quality: 92
+
+  pdd:
+    name: 拼多多
+    size: [750, 750]
+    mode: cover
+    bg: "#FFFFFF"
+    format: jpg
+    quality: 92
+
+  douyin:
+    name: 抖音小店
+    size: [1080, 1440]      # 3:4 竖版
+    mode: cover
+    bg: "#FFFFFF"
+    format: jpg
+    quality: 92
+
+  jd:
+    name: 京东
+    size: [800, 800]
+    mode: cover
+    bg: "#FFFFFF"
+    format: jpg
+    quality: 92
+
+  amazon:
+    name: 亚马逊
+    size: [1000, 1000]
+    mode: contain           # 亚马逊主图要求主体完整、四周留白
+    bg: "#FFFFFF"
+    format: jpg
+    quality: 95
